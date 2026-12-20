@@ -6,7 +6,8 @@ pipeline {
             agent { label 'test' }
             steps {
                 checkout scm
-                sh 'cp -r * /dummy/'
+                sh 'cp -r * /var/www/html/'
+
             }
         }
 
